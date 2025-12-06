@@ -1,4 +1,4 @@
 - Git Branching
 * run: git branch always
 * git branch _branchname => creates branch
-* git switch _otherbranch => switches to other
+* git switch _otherbranch, git checkout _branchname => switches to other branch
