@@ -5,3 +5,7 @@
 * git merge _branchname => on the branch where the work need to COME (run this command on master branch)
 
 * git branching: fast and slow merging
+
+
+
+* merge conflicts -just read and do NO AI here
