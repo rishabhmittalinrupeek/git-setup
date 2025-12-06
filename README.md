@@ -11,3 +11,7 @@
 
 - branching
 * run git status > git branch 
+* branch merge error need to settle via VS code interface is easier and understandable
+
+
+
