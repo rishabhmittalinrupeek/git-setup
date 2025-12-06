@@ -15,3 +15,6 @@
 
 
 
+
+
+"New merge in master but same file changed"
