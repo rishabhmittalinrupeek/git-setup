@@ -1,8 +1,9 @@
 1. Things to keep in mind in branching
 - fast merging, not fast merging
 
-
+2. Reading git stash 
 
 
 
 3. will connect github as well
+
