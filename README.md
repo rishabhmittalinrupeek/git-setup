@@ -15,6 +15,6 @@
 
 
 
-
-
 "New merge in master but same file changed"
+"Merge Conflict, current in git_setup"
+
