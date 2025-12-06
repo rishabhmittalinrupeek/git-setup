@@ -1,9 +1,17 @@
 1. Things to keep in mind in branching
 - fast merging, not fast merging
 
+<<<<<<< Updated upstream
 2. Reading git stash 
 
 
 
 3. will connect github as well
 
+=======
+
+
+
+
+3. will connect github as well
+>>>>>>> Stashed changes
