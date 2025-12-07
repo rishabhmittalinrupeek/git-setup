@@ -18,3 +18,5 @@
 "New merge in master but same file changed"
 "Merge Conflict, current in git_setup"
 
+
+Today day: Sunday, dec, 2025
