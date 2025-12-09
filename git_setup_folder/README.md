@@ -11,3 +11,5 @@
 * merge conflicts -just read and do NO AI here
 * rebase is done to avoid extra commit message on new branch (very less chances to run rebase on main/ master branch)
 
+* git reflog -> lets you see the history of all the things done
+* git reset --hard _commit_name or @HEAD{1}
