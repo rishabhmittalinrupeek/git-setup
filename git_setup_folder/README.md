@@ -9,3 +9,5 @@
 
 
 * merge conflicts -just read and do NO AI here
+* rebase is done to avoid extra commit message on new branch (very less chances to run rebase on main/ master branch)
+
